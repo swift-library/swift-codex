@@ -17,5 +17,5 @@ DerivedData/
 /Sources/CodexAppServer*/Generated/
 /.agent/*
 !/.agent/instructions/
-!/.agent/agents.json
+!/.agent/agents.yaml
 !/.agent/agents.resolved
